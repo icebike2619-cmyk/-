@@ -1,0 +1,6 @@
+{
+  "name": "SnackHub",
+  "description": "세상 모든 과자의 가격 비교 및 탐색 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
